@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+:root {
+  --color-warm-bg: #f5ede0;
+  --color-warm-bg-alt: #edddc8;
+  --color-accent: #a07850;
+  --color-accent-dark: #7a5c3a;
+  --color-text: #2d1f0e;
+  --color-muted: #7a5c3a;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+.font-heading { font-family: var(--font-heading), Georgia, serif; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-accent); border-radius: 2px; }
