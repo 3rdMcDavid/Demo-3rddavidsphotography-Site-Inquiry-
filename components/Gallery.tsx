@@ -8,7 +8,7 @@ const PHOTOS = [
   { src: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600&q=80', alt: 'Wedding ceremony', h: 420 },
   { src: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&q=80', alt: 'Close-up portrait', h: 500 },
   { src: 'https://images.unsplash.com/photo-1504703395950-b89145a5425b?w=600&q=80', alt: 'Outdoor portrait', h: 360 },
-  { src: 'https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=600&q=80', alt: 'Portrait in nature', h: 460 },
+  { src: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&q=80', alt: 'Portrait in nature', h: 460 },
   { src: 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&q=80', alt: 'Couple session', h: 380 },
   { src: 'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=600&q=80', alt: 'Family with kids', h: 400 },
   { src: 'https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=600&q=80', alt: 'Wedding portrait', h: 440 },
